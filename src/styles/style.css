@@ -193,23 +193,111 @@ main div nav {
 
 .section-movies{
     background-color: var(--color-surface);
-    padding-inline: 60px;
-    padding-block: 30px;
+    display: flex;
+    justify-content: center;
+    padding: 60px 0px;
+
+}
+
+.section-movies-container{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
 }
 
 .container-movies{
-    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px;
 }
 
 .section-movies h2{
     font-family: var(--font-title);
     font-size: var(--font-size-h2);
     color: var(--color-foreground);
+    font-weight: 400;
 }
 
 .section-movies h2 span {
     color: var(--color-brand);
 }
 
+/* --------- SECTION-DIFFERENTIONS --------- */
 
+.section-differentions {
+    background-color: var(--color-black);
+    display: flex;
+    justify-content: center;
+    padding: 60px 0px;
+    color: var(--color-foreground);
+}
+.section-differentions > div {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
 
+.differentions-content h2 {
+    font-size: var(--font-size-h2);
+    font-family: var(--font-title);
+    font-weight: 400px;
+}
+
+.differentions-content h2 span {
+   color: var(--color-brand);
+}
+
+.differentions-content p{
+    color: var(--color-foreground);
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+    width: 321px;
+}
+
+.section-differentions > dir{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.differentions-container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.differentions-card{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    background-color:var(--color-gray);
+    border-radius: 5px;
+    padding: 30px;
+}
+
+.differentions-card h3 {
+    color: var(--color-foreground);
+    font-family: var(--font-title);
+    font-size: var(--font-size-h4);
+    font-weight: 400px;
+}
+
+.differentions-card p{
+    color: var(--color-foreground);
+    font-size: var(--font-size-body);
+    font-family: var(--font-body);
+    width: 321px;
+}
+
+.footer{
+    background-color: black;
+    padding: 60px 0px;
+    text-align: center;
+    color: var(--color-foreground);
+    font-family: var(--font-title);
+}
+
+.footer span{
+    color: var(--color-brand);
+}
